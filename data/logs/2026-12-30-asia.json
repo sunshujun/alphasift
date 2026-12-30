@@ -1,0 +1,262 @@
+{
+  "session": "asia",
+  "date": "2026-12-30",
+  "finished_at": "2026-12-30T17:57:02+00:00",
+  "entries": [
+    {
+      "market": "cn",
+      "strategy": "balanced_alpha",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "b8aa6842517f",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "blue_chip_income",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "d08a72114d45",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "capital_heat",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "46f7bcb8fe94",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "dual_low",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "046c860da956",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "low_volatility_quality",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "9e77e961ee3c",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.2
+    },
+    {
+      "market": "cn",
+      "strategy": "momentum_quality",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "91da9ba05a43",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.2
+    },
+    {
+      "market": "cn",
+      "strategy": "oversold_reversal",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "a682c358ef9b",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "quality_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "0c5c704f998a",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.2
+    },
+    {
+      "market": "cn",
+      "strategy": "shrink_pullback",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "af0ec2272e62",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.3
+    },
+    {
+      "market": "cn",
+      "strategy": "volume_breakout",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "be4f0fb971a9",
+      "picks": 5,
+      "snapshot_source": "em_datacenter",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "hk",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "d3836531f034",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "jp",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "c598b406e994",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "kr",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "38eef248fc69",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "tw",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "953371c78001",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "in",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "57de9625df68",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    }
+  ],
+  "effective_dates": {
+    "cn": "2026-12-30",
+    "hk": "2026-12-30",
+    "jp": "2026-12-30",
+    "kr": "2026-12-30",
+    "tw": "2026-12-30",
+    "in": "2026-12-30"
+  },
+  "ai_entries": [
+    {
+      "market": "cn",
+      "strategy": "balanced_alpha",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 002738 announcement: Expecting value: line 1 column 1 (char 0) | 600256 announcement: Expecting value: line 1 column 1 (char 0) | 600577 announcement: Expecting value: line 1 column 1 (char 0) | 300457 announcement: Expecting value: line 1 column 1 (char 0) | 300450 announcement: Expecting value: line 1 column 1 (char 0) | +12 more",
+      "seconds": 10.0
+    },
+    {
+      "market": "cn",
+      "strategy": "blue_chip_income",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 601166 announcement: Expecting value: line 1 column 1 (char 0) | 000001 announcement: Expecting value: line 1 column 1 (char 0) | 600036 announcement: Expecting value: line 1 column 1 (char 0) | 600016 announcement: Expecting value: line 1 column 1 (char 0) | 601169 announcement: Expecting value: line 1 column 1 (char 0) | +11 more",
+      "seconds": 4.5
+    },
+    {
+      "market": "cn",
+      "strategy": "capital_heat",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 000938 announcement: Expecting value: line 1 column 1 (char 0) | 002709 announcement: Expecting value: line 1 column 1 (char 0) | 600206 announcement: Expecting value: line 1 column 1 (char 0) | 300390 announcement: Expecting value: line 1 column 1 (char 0) | 600392 announcement: Expecting value: line 1 column 1 (char 0) | +11 more",
+      "seconds": 3.4
+    },
+    {
+      "market": "cn",
+      "strategy": "dual_low",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 601997 announcement: Expecting value: line 1 column 1 (char 0) | 601128 announcement: Expecting value: line 1 column 1 (char 0) | 002958 announcement: Expecting value: line 1 column 1 (char 0) | 601117 announcement: Expecting value: line 1 column 1 (char 0) | 601577 announcement: Expecting value: line 1 column 1 (char 0) | +11 more",
+      "seconds": 3.3
+    },
+    {
+      "market": "cn",
+      "strategy": "low_volatility_quality",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 600801 announcement: Expecting value: line 1 column 1 (char 0) | 600060 announcement: Expecting value: line 1 column 1 (char 0) | 600674 announcement: Expecting value: line 1 column 1 (char 0) | 002352 announcement: Expecting value: line 1 column 1 (char 0) | 600901 announcement: Expecting value: line 1 column 1 (char 0) | +11 more",
+      "seconds": 6.4
+    },
+    {
+      "market": "cn",
+      "strategy": "momentum_quality",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 300017 announcement: Expecting value: line 1 column 1 (char 0) | 600933 announcement: cached error (retry deferred) | 300454 announcement: Expecting value: line 1 column 1 (char 0) | 002832 announcement: Expecting value: line 1 column 1 (char 0) | 600320 announcement: Expecting value: line 1 column 1 (char 0) | +11 more",
+      "seconds": 3.4
+    },
+    {
+      "market": "cn",
+      "strategy": "oversold_reversal",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 002432 announcement: cached error (retry deferred) | 600699 announcement: Expecting value: line 1 column 1 (char 0) | 000887 announcement: Expecting value: line 1 column 1 (char 0) | 002487 announcement: Expecting value: line 1 column 1 (char 0) | 300244 announcement: Expecting value: line 1 column 1 (char 0) | +11 more",
+      "seconds": 7.4
+    },
+    {
+      "market": "cn",
+      "strategy": "quality_value",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 600256 announcement: cached error (retry deferred) | 600426 announcement: Expecting value: line 1 column 1 (char 0) | 600060 announcement: cached error (retry deferred) | 600801 announcement: cached error (retry deferred) | 002048 announcement: cached error (retry deferred) | +11 more",
+      "seconds": 2.1
+    },
+    {
+      "market": "cn",
+      "strategy": "shrink_pullback",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=15; Candidate context row errors: 601169 announcement: cached error (retry deferred) | 601916 announcement: Expecting value: line 1 column 1 (char 0) | 601997 announcement: cached error (retry deferred) | 600583 announcement: Expecting value: line 1 column 1 (char 0) | 002807 announcement: cached error (retry deferred) | +11 more",
+      "seconds": 3.1
+    },
+    {
+      "market": "cn",
+      "strategy": "volume_breakout",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "Candidate context collected rows=8; Candidate context row errors: 300073 announcement: cached error (retry deferred) | 002935 announcement: Expecting value: line 1 column 1 (char 0) | 300678 announcement: Expecting value: line 1 column 1 (char 0) | 301331 announcement: Expecting value: line 1 column 1 (char 0) | 300389 announcement: Expecting value: line 1 column 1 (char 0) | +4 more",
+      "seconds": 5.0
+    }
+  ]
+}
